@@ -9,7 +9,7 @@ export const sections: { route: Section; label: string; note: string }[] = [
   { route: 'map', label: 'Map', note: '12 buildings' },
   { route: 'news', label: 'News', note: '2 new' },
   { route: 'events', label: 'Events', note: 'this week' },
-  { route: 'aces', label: 'Augie Aces', note: '240 pts' },
+  { route: 'aces', label: 'Augie Aces', note: 'campus rides' },
   { route: 'cafeteria', label: 'Cafeteria Menu', note: 'today' },
 ];
 
@@ -40,12 +40,15 @@ export const events = [
   { day: '17', mon: 'OCT', title: 'Cross-Country Augustana Interregional Invitational', time: '11:00a' },
 ];
 
+// Source: https://www.augustana.edu/student-life/groups/aces (checked Nov 2026)
 export const aces = {
-  lead: 'Augie Aces — your campus rewards',
-  rows: [
-    { pts: '240', title: 'Current balance', meta: 'Silver tier · 60 pts to Gold' },
-    { pts: '50', title: 'Free coffee, campus café', meta: 'Redeem at checkout' },
-    { pts: '150', title: 'Augustana hoodie', meta: 'Campus bookstore' },
+  lead: 'Augustana College Express Service — free rides around campus.',
+  phone: '309-794-7550',
+  details: [
+    { label: 'Hours', text: 'Every night', meta: '6:00p – 12:30a' },
+    { label: 'Area', text: '28th St to 45th St', meta: '5th Ave to 14th Ave' },
+    { label: 'Bring', text: 'Your Augustana ID', meta: 'Drivers will ask to see it' },
+    { label: 'Note', text: 'Groups of 2 or fewer', meta: 'No pickups or drop-offs at businesses' },
   ],
 };
 
