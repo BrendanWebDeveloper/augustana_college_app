@@ -1,5 +1,6 @@
 // Placeholder content carried over from the HTML prototype.
-// Replace with real feeds (events calendar, news, dining menu) when available.
+// Replace with real feeds (events calendar, dining menu) when available.
+// News is live: see src/news.ts and scripts/fetch-news.mjs.
 
 export const term = 'FALL TERM · WEEK 6';
 
@@ -7,7 +8,7 @@ export type Section = 'map' | 'news' | 'events' | 'aces' | 'cafeteria';
 
 export const sections: { route: Section; label: string; note: string }[] = [
   { route: 'map', label: 'Map', note: '104 locations' },
-  { route: 'news', label: 'News', note: '2 new' },
+  { route: 'news', label: 'News', note: 'from augustana.edu' },
   { route: 'events', label: 'Events', note: 'this week' },
   { route: 'aces', label: 'Augie Aces', note: 'campus rides' },
   { route: 'cafeteria', label: 'Cafeteria Menu', note: 'today' },
@@ -15,24 +16,6 @@ export const sections: { route: Section; label: string; note: string }[] = [
 
 // Decoded from the QR code printed on assets/campus-map.jpg ("Scan for online interactive map").
 export const interactiveMapUrl = 'https://map.concept3d.com/?id=415#!ct/17279';
-
-export const news = [
-  {
-    tag: 'CAMPUS',
-    head: 'Library extends weekend hours starting next month',
-    dek: 'Founders Library will stay open until 2a on Fridays and Saturdays through the end of term.',
-  },
-  {
-    tag: 'ATHLETICS',
-    head: 'Soccer clinches conference semifinal spot',
-    dek: "A late goal in the final minutes secured Augustana's place in next week's bracket.",
-  },
-  {
-    tag: 'ACADEMICS',
-    head: 'Registration for spring term opens Monday',
-    dek: 'Advising holds must be cleared before students can enroll in courses.',
-  },
-];
 
 export const events = [
   { day: '13', mon: 'OCT', title: "Women's Volleyball vs. Benedictine", time: '6:00p' },
