@@ -33,14 +33,14 @@ export default function RootLayout() {
           contentStyle: { backgroundColor: colors.cream },
           header: ({ navigation, options, back }) => (
             <TopBar
-              title={options.title ?? 'AUGUSTANA'}
+              title={options.title ?? 'AUGUSTANA COLLEGE APP'}
               subtitle={back ? 'AUGUSTANA COLLEGE' : term}
               onBack={back ? navigation.goBack : undefined}
             />
           ),
         }}
       >
-        <Stack.Screen name="index" options={{ title: 'AUGUSTANA' }} />
+        <Stack.Screen name="index" options={{ title: 'AUGUSTANA COLLEGE APP' }} />
         <Stack.Screen name="map" options={{ title: 'MAP' }} />
         <Stack.Screen name="news" options={{ title: 'NEWS' }} />
         <Stack.Screen name="events" options={{ title: 'EVENTS' }} />

@@ -13,18 +13,20 @@ export function TopBar({ title, subtitle, onBack }: Props) {
   const insets = useSafeAreaInsets();
 
   return (
-    <View style={[styles.bar, { paddingTop: insets.top + 12 }]}>
-      <Pressable
-        onPress={onBack}
-        disabled={!onBack}
-        accessibilityRole="button"
-        accessibilityLabel="Back"
-        hitSlop={10}
-        style={[styles.back, !onBack && styles.hidden]}
-      >
-        <Text style={styles.backText}>←</Text>
-      </Pressable>
-      <View>
+    <View style={[styles.bar, { paddingTop: insets.top + 12 }, !onBack && styles.centered]}>
+      {onBack ? (
+        <Pressable
+          onPress={onBack}
+          accessibilityRole="button"
+          accessibilityLabel="Back"
+          hitSlop={10}
+          style={styles.back}
+        >
+          <Text style={styles.backText}>←</Text>
+        </Pressable>
+      ) : null}
+      {/* With no back button (home screen), the title is centered. */}
+      <View style={!onBack && styles.centeredText}>
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.subtitle}>{subtitle}</Text>
       </View>
@@ -50,7 +52,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
-  hidden: { opacity: 0 },
+  centered: { justifyContent: 'center' },
+  centeredText: { alignItems: 'center' },
   backText: { fontFamily: fonts.mono, fontSize: 14, color: colors.cream },
   title: { fontFamily: fonts.displaySemi, fontSize: 19, color: colors.cream, letterSpacing: 0.2 },
   subtitle: { fontFamily: fonts.mono, fontSize: 10, color: colors.brass, marginTop: 2 },

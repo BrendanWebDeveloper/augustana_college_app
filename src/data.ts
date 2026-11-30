@@ -6,12 +6,15 @@ export const term = 'FALL TERM · WEEK 6';
 export type Section = 'map' | 'news' | 'events' | 'aces' | 'cafeteria';
 
 export const sections: { route: Section; label: string; note: string }[] = [
-  { route: 'map', label: 'Map', note: '12 buildings' },
+  { route: 'map', label: 'Map', note: '104 locations' },
   { route: 'news', label: 'News', note: '2 new' },
   { route: 'events', label: 'Events', note: 'this week' },
   { route: 'aces', label: 'Augie Aces', note: 'campus rides' },
   { route: 'cafeteria', label: 'Cafeteria Menu', note: 'today' },
 ];
+
+// Decoded from the QR code printed on assets/campus-map.jpg ("Scan for online interactive map").
+export const interactiveMapUrl = 'https://map.concept3d.com/?id=415#!ct/17279';
 
 export const news = [
   {
