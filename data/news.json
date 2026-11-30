@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-11-30T10:30:16.704Z",
+  "updatedAt": "2026-11-30T23:56:57.806Z",
   "items": [
+    {
+      "title": "Augustana professor recognized with ‘Pay It Forward’ award",
+      "url": "https://www.augustana.edu/about-us/news/augustana-professor-recognized-pay-it-forward-award",
+      "date": "November 30, 2026",
+      "summary": "Augustana College Professor Jeff Coussens '80, Dino Hayz and Tina Hayz were recognized through WQAD News 8 and Ascentra Credit Union’s “Pay It Forward” program for their years of dedication to The Penguin Project of the Quad Cities.",
+      "image": "https://www.augustana.edu/files/2026-11/2024-02-15_penguin_project_aladdin1.jpg"
+    },
     {
       "title": "Augustana students present Rock Island wetlands research Dec. 2",
       "url": "https://www.augustana.edu/about-us/news/augustana-students-present-rock-island-wetlands-research-dec-2",
@@ -99,13 +106,6 @@
       "date": "October 14, 2026",
       "summary": "Dr. Eric Newell steps into the role of director of choral activities with a deep appreciation for the Augustana Choir’s rich history and a passion for choral music. In this Q&A, he shares what drew him to Augustana, what he’s looking forward to and his hopes for the choir’s future.",
       "image": "https://www.augustana.edu/files/2026-10/Choir_TopOfStory.jpg"
-    },
-    {
-      "title": "Symposium Day 2026 shares the power of story",
-      "url": "https://www.augustana.edu/about-us/news/symposium-day-2026-shares-power-story",
-      "date": "October 8, 2026",
-      "summary": "What can a story do? For this fall's Symposium Day, Augustana’s campus spent a day exploring that question from different angles.",
-      "image": "https://www.augustana.edu/files/2026-10/Symposium_Ken_Liu.JPG"
     }
   ]
 }
