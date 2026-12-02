@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-11-30T23:56:57.806Z",
+  "updatedAt": "2026-12-02T08:32:33.047Z",
   "items": [
+    {
+      "title": "$10,000 Business Plan Competition open for 2027",
+      "url": "https://www.augustana.edu/about-us/news/business-plan-competition",
+      "date": "December 1, 2026",
+      "summary": "The 11th annual Augustana College Business Plan Competition invites teams or individual students to present their ideas to a panel of business professionals.",
+      "image": "https://www.augustana.edu/files/2023-12/Augustana_Business_Plan_Competition.jpg"
+    },
     {
       "title": "Augustana professor recognized with ‘Pay It Forward’ award",
       "url": "https://www.augustana.edu/about-us/news/augustana-professor-recognized-pay-it-forward-award",
@@ -99,13 +106,6 @@
       "date": "October 15, 2026",
       "summary": "Augustana College welcomes four new members to its Board of Trustees. Elected during the board’s recent meetings, the new trustees began their four-year terms this fall.",
       "image": null
-    },
-    {
-      "title": "Meet the Augustana Choir's new director",
-      "url": "https://www.augustana.edu/about-us/news/meet-augustana-choirs-new-director",
-      "date": "October 14, 2026",
-      "summary": "Dr. Eric Newell steps into the role of director of choral activities with a deep appreciation for the Augustana Choir’s rich history and a passion for choral music. In this Q&A, he shares what drew him to Augustana, what he’s looking forward to and his hopes for the choir’s future.",
-      "image": "https://www.augustana.edu/files/2026-10/Choir_TopOfStory.jpg"
     }
   ]
 }
