@@ -1,7 +1,21 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-02T08:32:33.047Z",
+  "updatedAt": "2026-12-03T13:08:49.467Z",
   "items": [
+    {
+      "title": "Tran '20 returns to campus to share his doctoral research",
+      "url": "https://www.augustana.edu/about-us/news/tran-20-returns-campus-share-his-doctoral-research",
+      "date": "December 2, 2026",
+      "summary": "When Dr. Long Tran walked back into the Hanson Hall of Science, he returned to the building where his research career began. The 2020 alumnus talked about his Augustana experience and presented the doctoral work he recently completed at Baylor College of Medicine.",
+      "image": "https://www.augustana.edu/files/2026-12/Tran_presentation.jpeg"
+    },
+    {
+      "title": "Making the path to law school more affordable",
+      "url": "https://www.augustana.edu/about-us/news/making-path-law-school-more-affordable",
+      "date": "December 1, 2026",
+      "summary": "Dr. Paul Baumgardner, associate professor of political science, worked with the Office of Advancement to create the donor-funded Augustana Law School Preparation Grant program. The program helps qualified students pay for LSAT prep courses, exam fees and application costs.",
+      "image": "https://www.augustana.edu/files/2026-12/Baumgardner_Paul.jpg"
+    },
     {
       "title": "$10,000 Business Plan Competition open for 2027",
       "url": "https://www.augustana.edu/about-us/news/business-plan-competition",
@@ -92,20 +106,6 @@
       "date": "October 21, 2026",
       "summary": "Augustana College is one of 10 schools recognized as a 2027 Small-Program Mentorship Standout by College Music Major. Smaller music programs where \"close faculty access and meaningful undergraduate responsibility shape student development\" were selected from across the country.",
       "image": "https://www.augustana.edu/files/2026-10/Aguilar.jpg"
-    },
-    {
-      "title": "Learning to lead when there are no easy answers",
-      "url": "https://www.augustana.edu/about-us/news/learning-lead-when-there-are-no-easy-answers",
-      "date": "October 16, 2026",
-      "summary": "Moderated by President Andrea Talentino, the gathering brought together Augustana and Trinity College of Nursing & Health Sciences educators, alumni, clinicians, researchers and public health leaders to explore a central question: What must students develop now to exercise judgment, earn trust and lead through challenges no curriculum can predict?",
-      "image": "https://www.augustana.edu/files/2026-10/2026_10_09_Futurist_Thinking_Series_DP_18.JPG"
-    },
-    {
-      "title": "Four alumni selected for Augustana's Board of Trustees",
-      "url": "https://www.augustana.edu/about-us/news/four-alumni-selected-augustanas-board-trustees",
-      "date": "October 15, 2026",
-      "summary": "Augustana College welcomes four new members to its Board of Trustees. Elected during the board’s recent meetings, the new trustees began their four-year terms this fall.",
-      "image": null
     }
   ]
 }
