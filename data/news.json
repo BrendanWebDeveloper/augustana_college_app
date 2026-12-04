@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-03T13:08:49.467Z",
+  "updatedAt": "2026-12-04T19:37:45.119Z",
   "items": [
+    {
+      "title": "Augustana College recognized for ‘advancing rural student success’",
+      "url": "https://www.augustana.edu/about-us/news/augustana-college-recognized-advancing-rural-student-success",
+      "date": "December 3, 2026",
+      "summary": "College students from rural communities can face particular challenges when it comes to making the most of college. Rural students at Augustana College, however, are “engaged at substantially high levels” in life at college, according to analyses of the 2026 National Survey of Student Engagement (NSSE).",
+      "image": "https://www.augustana.edu/files/2026-12/2026_NSSE_thumb.jpg"
+    },
     {
       "title": "Tran '20 returns to campus to share his doctoral research",
       "url": "https://www.augustana.edu/about-us/news/tran-20-returns-campus-share-his-doctoral-research",
@@ -99,13 +106,6 @@
       "date": "October 23, 2026",
       "summary": "Augustana's annual celebration of the Festival of Sankta Lucia on Nov. 30, 2026, will commemorate the holiday with traditional Scandinavian Christmas carols, lessons and poetry.",
       "image": "https://www.augustana.edu/files/news/Sankta_Lucia_Ascension_Chapel_2022_r.jpeg"
-    },
-    {
-      "title": "Augustana music program stands out for faculty mentorship",
-      "url": "https://www.augustana.edu/about-us/news/augustana-music-program-stands-out-faculty-mentorship",
-      "date": "October 21, 2026",
-      "summary": "Augustana College is one of 10 schools recognized as a 2027 Small-Program Mentorship Standout by College Music Major. Smaller music programs where \"close faculty access and meaningful undergraduate responsibility shape student development\" were selected from across the country.",
-      "image": "https://www.augustana.edu/files/2026-10/Aguilar.jpg"
     }
   ]
 }
