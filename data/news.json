@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-10T01:18:59.793Z",
+  "updatedAt": "2026-12-11T04:11:47.930Z",
   "items": [
+    {
+      "title": "Augustana student researchers discover endangered wildlife in Southwest Rock Island wetlands",
+      "url": "https://www.augustana.edu/about-us/news/augustana-student-researchers-discover-endangered-wildlife-southwest-rock-island",
+      "date": "December 9, 2026",
+      "summary": "Just six months into a five-year study of the Southwest Rock Island wetlands, Augustana College student researchers have documented a surprising variety of wildlife, including more than a dozen threatened and endangered bird species and three at-risk bat species. The research will help the City of Rock Island better understand the area's ecological diversity and guide its long-term management and protection.",
+      "image": "https://www.augustana.edu/files/2026-12/students_kayakingWEB.jpeg"
+    },
     {
       "title": "Houston, we have talent",
       "url": "https://www.augustana.edu/about-us/news/houston-we-have-talent",
@@ -99,13 +106,6 @@
       "date": "November 24, 2026",
       "summary": "The 2026 Open Doors report lists Augustana at the top for enrolling international students, and near the top for number of students studying internationally. Nearly 46% of Augustana students studied abroad during the most recent reporting period.",
       "image": "https://www.augustana.edu/files/2026-11/GlobalMentor.jpg"
-    },
-    {
-      "title": "Augustana College earns national recognition for career development",
-      "url": "https://www.augustana.edu/about-us/news/augustana-college-earns-national-recognition-career-development",
-      "date": "November 19, 2026",
-      "summary": "Augustana's Career Development and Vocation team has received a 2026 Handshake Career Spark Award, recognizing its work to connect students with employers, expand career opportunities and support students’ professional growth.",
-      "image": "https://www.augustana.edu/files/2026-11/IMG_0497.jpeg"
     }
   ]
 }
