@@ -1,12 +1,19 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-11T04:11:47.930Z",
+  "updatedAt": "2026-12-12T03:58:31.973Z",
   "items": [
+    {
+      "title": "Augustana professor's research takes steps to improve walking in older adults",
+      "url": "https://www.augustana.edu/about-us/news/augustana-professors-research-takes-steps-improve-walking-older-adults",
+      "date": "December 11, 2026",
+      "summary": "Dr. Mike Miller uses his mechanical engineering background to research the biomechanics of sit-to-walk transitions. Understanding how older adults move helps tailor rehabilitation, movement strategies, and braces or devices to overcome weaknesses or improve strength.",
+      "image": "https://www.augustana.edu/files/2026-12/Miller_Mike_students.jpg"
+    },
     {
       "title": "Augustana student researchers discover endangered wildlife in Southwest Rock Island wetlands",
       "url": "https://www.augustana.edu/about-us/news/augustana-student-researchers-discover-endangered-wildlife-southwest-rock-island",
       "date": "December 9, 2026",
-      "summary": "Just six months into a five-year study of the Southwest Rock Island wetlands, Augustana College student researchers have documented a surprising variety of wildlife, including more than a dozen threatened and endangered bird species and three at-risk bat species. The research will help the City of Rock Island better understand the area's ecological diversity and guide its long-term management and protection.",
+      "summary": "Just six months into a five-year study of the Southwest Rock Island wetlands, student researchers have documented a surprising variety of wildlife, including threatened and endangered bird species and three at-risk bat species. Their findings will help the City of Rock Island guide its long-term management and protection of the important natural resource.",
       "image": "https://www.augustana.edu/files/2026-12/students_kayakingWEB.jpeg"
     },
     {
@@ -99,13 +106,6 @@
       "date": "November 24, 2026",
       "summary": "For students hoping to explore opportunities abroad, getting a passport is an important first step, but the cost can be a barrier. Through the My FIRST Passport Award program, Augustana helps make first passports affordable, opening doors to conferences, research trips and study abroad programs.",
       "image": "https://www.augustana.edu/files/2026-11/FIRSTStudyAway.jpg"
-    },
-    {
-      "title": "Augustana College nationally recognized for global education",
-      "url": "https://www.augustana.edu/about-us/news/augustana-college-nationally-recognized-global-education",
-      "date": "November 24, 2026",
-      "summary": "The 2026 Open Doors report lists Augustana at the top for enrolling international students, and near the top for number of students studying internationally. Nearly 46% of Augustana students studied abroad during the most recent reporting period.",
-      "image": "https://www.augustana.edu/files/2026-11/GlobalMentor.jpg"
     }
   ]
 }
