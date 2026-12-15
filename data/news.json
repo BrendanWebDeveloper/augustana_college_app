@@ -1,7 +1,21 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-12T03:58:31.973Z",
+  "updatedAt": "2026-12-15T08:20:11.000Z",
   "items": [
+    {
+      "title": "Augustana College names C. Yousuf George next provost",
+      "url": "https://www.augustana.edu/about-us/news/augustana-college-names-c-yousuf-george-next-provost",
+      "date": "December 14, 2026",
+      "summary": "Augustana College has named C. Yousuf George, Ph.D., its next provost and vice president of academic affairs, effective July 2027, pending final arrangements/details. Dr. George currently serves as dean of the College of Visual, Performing Arts and Design and professor of mathematics at Nazareth University in Rochester, N.Y.",
+      "image": "https://www.augustana.edu/files/2026-12/Yousuf_George_thumb.jpg"
+    },
+    {
+      "title": "2027 MLK Day celebration schedule",
+      "url": "https://www.augustana.edu/about-us/news/2027-mlk-day-celebration-schedule",
+      "date": "December 14, 2026",
+      "summary": "Augustana College’s annual celebration of Dr. Martin Luther King Jr.’s life and legacy centers on the theme “Building the Beloved Community: It Starts With Us.” This year’s theme invites us to reflect on our shared responsibility to create communities rooted in justice, compassion, and belonging, while recognizing that each of us has the ability to make a meaningful difference right where we are.",
+      "image": "https://www.augustana.edu/files/2026-12/2027_MLK_Landing.jpg"
+    },
     {
       "title": "Augustana professor's research takes steps to improve walking in older adults",
       "url": "https://www.augustana.edu/about-us/news/augustana-professors-research-takes-steps-improve-walking-older-adults",
@@ -92,20 +106,6 @@
       "date": "November 30, 2026",
       "summary": "Augustana College Professor Jeff Coussens '80, Dino Hayz and Tina Hayz were recognized through WQAD News 8 and Ascentra Credit Union’s “Pay It Forward” program for their years of dedication to The Penguin Project of the Quad Cities.",
       "image": "https://www.augustana.edu/files/2026-11/2024-02-15_penguin_project_aladdin1.jpg"
-    },
-    {
-      "title": "Augustana students present Rock Island wetlands research Dec. 2",
-      "url": "https://www.augustana.edu/about-us/news/augustana-students-present-rock-island-wetlands-research-dec-2",
-      "date": "November 24, 2026",
-      "summary": "Bird surveys conducted as part of Augustana's research in the Southwest Rock Island Wetlands indicate the area provides important habitat for more than a dozen bird species of conservation concern tracked by the Illinois Department of Natural Resources. Student researchers will share preliminary findings from 6-7 p.m. on Dec. 2. The public is invited.",
-      "image": "https://www.augustana.edu/files/2026-11/UMC2026.jpg"
-    },
-    {
-      "title": "My FIRST Passport Award program opens doors to international opportunities",
-      "url": "https://www.augustana.edu/about-us/news/my-first-passport-award-program-opens-doors-international-opportunities",
-      "date": "November 24, 2026",
-      "summary": "For students hoping to explore opportunities abroad, getting a passport is an important first step, but the cost can be a barrier. Through the My FIRST Passport Award program, Augustana helps make first passports affordable, opening doors to conferences, research trips and study abroad programs.",
-      "image": "https://www.augustana.edu/files/2026-11/FIRSTStudyAway.jpg"
     }
   ]
 }
