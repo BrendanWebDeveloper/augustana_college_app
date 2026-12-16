@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-15T08:20:11.000Z",
+  "updatedAt": "2026-12-16T04:56:48.748Z",
   "items": [
+    {
+      "title": "Augustana student works to bring others with her to Harvard conference",
+      "url": "https://www.augustana.edu/about-us/news/augustana-student-works-bring-others-her-harvard-conference",
+      "date": "December 15, 2026",
+      "summary": "Fatima Zahra Hamdoune '28 and eight classmates attended the Harvard Undergraduate Women in Business (HUWIB) conference. They heard from influential business leaders, explored potential career paths and connected with young women from across the country.",
+      "image": "https://www.augustana.edu/files/2026-12/Harvard_conference.jpg"
+    },
     {
       "title": "Augustana College names C. Yousuf George next provost",
       "url": "https://www.augustana.edu/about-us/news/augustana-college-names-c-yousuf-george-next-provost",
@@ -48,7 +55,7 @@
       "title": "Inspired by experience, guided by service",
       "url": "https://www.augustana.edu/about-us/news/inspired-experience-guided-service",
       "date": "December 4, 2026",
-      "summary": "Dr. Spalding was born on Kodiak Island, Alaska, the traditional home of his mother’s Alutiiq/Sugpiaq family. His family lived in Seward when he was in grades K-12. Today he has a private dental practice in Anchorage and also serves patients in need through Project Access there.",
+      "summary": "Dr. Charles Spalding '05 was born on Kodiak Island, Alaska, the traditional home of his mother’s Alutiiq/Sugpiaq family. His family lived in Seward when he was in grades K-12. Today he has a private dental practice in Anchorage and also serves patients in need through Project Access there.",
       "image": "https://www.augustana.edu/files/2026-12/Spalding_Charles_thumb.jpg"
     },
     {
@@ -99,13 +106,6 @@
       "date": "December 1, 2026",
       "summary": "The 11th annual Augustana College Business Plan Competition invites teams or individual students to present their ideas to a panel of business professionals.",
       "image": "https://www.augustana.edu/files/2023-12/Augustana_Business_Plan_Competition.jpg"
-    },
-    {
-      "title": "Augustana professor recognized with ‘Pay It Forward’ award",
-      "url": "https://www.augustana.edu/about-us/news/augustana-professor-recognized-pay-it-forward-award",
-      "date": "November 30, 2026",
-      "summary": "Augustana College Professor Jeff Coussens '80, Dino Hayz and Tina Hayz were recognized through WQAD News 8 and Ascentra Credit Union’s “Pay It Forward” program for their years of dedication to The Penguin Project of the Quad Cities.",
-      "image": "https://www.augustana.edu/files/2026-11/2024-02-15_penguin_project_aladdin1.jpg"
     }
   ]
 }
