@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-16T20:09:57.920Z",
+  "updatedAt": "2026-12-18T16:37:41.529Z",
   "items": [
+    {
+      "title": "Augustana students’ event focused on hearing health and Deaf culture",
+      "url": "https://www.augustana.edu/about-us/news/augustana-students-event-focused-hearing-health-and-deaf-culture",
+      "date": "December 17, 2026",
+      "summary": "Three Augustana College seniors brought hearing health and Deaf culture into focus at a free campus event Nov. 3, giving community members a chance to explore audiology, try American Sign Language (ASL) and receive hearing screenings. The event was part of the communication sciences and disorders majors’ capstone project.",
+      "image": null
+    },
     {
       "title": "Augustana student works to bring others with her to Harvard conference",
       "url": "https://www.augustana.edu/about-us/news/augustana-student-works-bring-others-her-harvard-conference",
@@ -99,13 +106,6 @@
       "date": "December 1, 2026",
       "summary": "Dr. Paul Baumgardner, associate professor of political science, worked with the Office of Advancement to create the donor-funded Augustana Law School Preparation Grant program. The program helps qualified students pay for LSAT prep courses, exam fees and application costs.",
       "image": "https://www.augustana.edu/files/2026-12/Baumgardner_Paul.jpg"
-    },
-    {
-      "title": "$10,000 Business Plan Competition open for 2027",
-      "url": "https://www.augustana.edu/about-us/news/business-plan-competition",
-      "date": "December 1, 2026",
-      "summary": "The 11th annual Augustana College Business Plan Competition invites teams or individual students to present their ideas to a panel of business professionals.",
-      "image": "https://www.augustana.edu/files/2023-12/Augustana_Business_Plan_Competition.jpg"
     }
   ]
 }
