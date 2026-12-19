@@ -1,7 +1,14 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-18T16:37:41.529Z",
+  "updatedAt": "2026-12-19T15:42:33.948Z",
   "items": [
+    {
+      "title": "Augustana interns discover more than sloths in Costa Rica",
+      "url": "https://www.augustana.edu/about-us/news/augustana-interns-discover-more-sloths-costa-rica",
+      "date": "December 18, 2026",
+      "summary": "From assisting patients at a medical clinic to caring for baby sloths at a rescue center, Augustana College students are gaining professional experience while immersing themselves in Costa Rica’s culture through stays with host families.",
+      "image": "https://www.augustana.edu/files/2026-12/Stanley_Maggie.jpg"
+    },
     {
       "title": "Augustana students’ event focused on hearing health and Deaf culture",
       "url": "https://www.augustana.edu/about-us/news/augustana-students-event-focused-hearing-health-and-deaf-culture",
@@ -99,13 +106,6 @@
       "date": "December 2, 2026",
       "summary": "When Dr. Long Tran walked back into the Hanson Hall of Science, he returned to the building where his research career began. The 2020 alumnus talked about his Augustana experience and presented the doctoral work he recently completed at Baylor College of Medicine.",
       "image": "https://www.augustana.edu/files/2026-12/Tran_presentation.jpeg"
-    },
-    {
-      "title": "Making the path to law school more affordable",
-      "url": "https://www.augustana.edu/about-us/news/making-path-law-school-more-affordable",
-      "date": "December 1, 2026",
-      "summary": "Dr. Paul Baumgardner, associate professor of political science, worked with the Office of Advancement to create the donor-funded Augustana Law School Preparation Grant program. The program helps qualified students pay for LSAT prep courses, exam fees and application costs.",
-      "image": "https://www.augustana.edu/files/2026-12/Baumgardner_Paul.jpg"
     }
   ]
 }
