@@ -1,6 +1,6 @@
 {
   "source": "https://augustana.net/csldining/new_app/",
-  "updatedAt": "2026-12-21T10:14:59.757Z",
+  "updatedAt": "2026-12-21T20:05:08.921Z",
   "items": [
     {
       "date": "2026-12-21",
@@ -234,6 +234,459 @@
         "Vegetarian (VGT)",
         "Gluten Free (GF)",
         "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Breakfast"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Scrambled Eggs (VGT)",
+        "Hashbrowns (VGT)",
+        "Bacon (GF)",
+        "Sausage Egg Cheese Breakfast Ciabatta",
+        "French Toast (VGT) w/Strawberries"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Baked Cheezy Beef Hot Dog",
+        "Hot Ham & Swiss on Bun",
+        "Crinkle Cut Fries (VGT)",
+        "Macaroni Salad (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Italian Sausage & Peppers",
+        "Coconut Curry Cod Filet",
+        "Rice Pilaf (GF) (V)",
+        "Dinner Rolls (VGT)",
+        "Fresh Vegetable (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Fried Chicken Wings",
+        "Garlic Bread Grilled Cheese Sandwich",
+        "Waffle Fries (VGT)",
+        "Macaroni Salad (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Fried Chicken Wings",
+        "Rotini Mac & Cheese (VGT)",
+        "Cajun Rice Pilaf (GF) (V)",
+        "Baked Beans (GF) (V)",
+        "Jalapeno Cornbread Muffins (VGT)",
+        "Sweet Corn w/Peppers & Onions (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Bella Luna",
+      "dishes": [
+        "Pasta Bar",
+        "Creamy Andouille Vegetable Pasta",
+        "Sausage Pizza",
+        "Garlic Cheese Pizza (VGT)",
+        "Mushroom & Cheese (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Global Fusion",
+      "dishes": [
+        "Sweet & Sour Chicken",
+        "Pot Stickers (CSME)",
+        "White Rice (GF) (V)"
+      ],
+      "tags": [
+        "Gluten Free (GF)",
+        "Vegan (V)",
+        "Contains Sesame"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Global Fusion",
+      "dishes": [
+        "Korean Beef Bowl",
+        "Stir Fry Vegetables (GF)",
+        "Vegetable Spring Rolls (VGT)",
+        "White Rice (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Wild Thymes",
+      "dishes": [
+        "Lentil Taco w/Carrot Slaw (GF/V)",
+        "Spanish Rice (GF) (V)",
+        "Chipotle Beans (GF) (V)",
+        "Fresh Vegetable (V) (GF)"
+      ],
+      "tags": [
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Breakfast"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Scrambled Eggs (VGT)",
+        "Chorizo & Eggs",
+        "Sausage Links (GF)",
+        "Sweet Potato Tator Tots (VGT)",
+        "Cherry Strudel Bites"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Herb Roasted Chicken Sandwich (Halal)",
+        "Onion Rings (VGT)",
+        "Pasta Salad (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Halal"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Chicken Parmesan",
+        "Pasta (V) Marinara Sauce (GF) (V)",
+        "Cheese Pizza Portobello (VGT) (GF)",
+        "Breadsticks (VGT)",
+        "Fresh Vegetable (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Chicken Tenders (Halal)",
+        "Shoestring Fries (VGT)",
+        "Pasta Salad (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Halal"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Flamin' Chicken Mac & Cheese (spicy)",
+        "Old Bay Crusted Cod Filet (GF)",
+        "Lemon Garlic Rice (GF) (V)",
+        "Garlic Bread (VGT)",
+        "Fresh Vegetable (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Bella Luna",
+      "dishes": [
+        "Pasta Bar",
+        "Baked Gemellini w/Spicy Sausage (pork alert)",
+        "Cheese Pizza (VGT)",
+        "Spicy Sausage Pizza",
+        "Pepperoni Banana Pepper Pizza"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "May Contain Pork"
+      ]
+    },
+    {
+      "date": "2027-01-05",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Wild Thymes",
+      "dishes": [
+        "Aloo Gobi (GF) (V)",
+        "Basmati Rice (GF) (V)",
+        "Naan Bread (VGT)",
+        "Fresh Vegetable (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Breakfast"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Scrambled Eggs (VGT)",
+        "Sausage Links (GF)",
+        "Fried Breakfast Potatoes (VGT)",
+        "Pancakes (VGT)",
+        "Chicken & Waffle"
+      ],
+      "tags": [
+        "Vegetarian (VGT)"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Roast Beef Melt",
+        "Mediterranean Wrap (VGT)",
+        "Fritos Corn Chips (V) (GF)",
+        "Chili Crisp Cucumber (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Dinner"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Sheppard's Pie",
+        "Sriracha Butter Roasted Swai Filet (GF)",
+        "Orzo Poblano Gratin (VGT)",
+        "Garlic Parmesan Breadsticks (VGT)",
+        "Fresh Vegetables (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Grilled Cheese Sandwich (VGT)",
+        "Ham & Cheese Croissant (pork alert)",
+        "Kettle Chips (GF) (V)",
+        "Chili Crisp Cucumber (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)",
+        "May Contain Pork"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Lunch"
+      ],
+      "station": "The Carvery",
+      "dishes": [
+        "Blackened Chicken (GF,Halal)",
+        "Herb Roasted Potatoes (GF) (V)",
+        "Fried Mini Tacos",
+        "Breadsticks (VGT)",
+        "Roasted Garlic Brussels Sprouts (GF) (V)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)",
+        "Vegan (V)",
+        "Halal"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Bella Luna",
+      "dishes": [
+        "Mac & Cheese Bar",
+        "Pepperoni Pizza",
+        "Cheese Pizza (VGT)",
+        "Chicken Bacon Pizza"
+      ],
+      "tags": [
+        "Vegetarian (VGT)"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Global Fusion",
+      "dishes": [
+        "Stir Fried Pork Sesame Noodles (CSME)",
+        "Wok Fried Napa Cabbage & Mushrooms (GF) (V)",
+        "Pork Potstickers (pork alert)",
+        "White Rice (GF) (V)"
+      ],
+      "tags": [
+        "Gluten Free (GF)",
+        "Vegan (V)",
+        "Contains Sesame",
+        "May Contain Pork"
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "meals": [
+        "Lunch",
+        "Dinner"
+      ],
+      "station": "Wild Thymes",
+      "dishes": [
+        "Vindaloo Vegetable (GF) (V)",
+        "Basmati Rice (GF) (V)",
+        "Fresh Vegetables (GF) (V)"
+      ],
+      "tags": [
+        "Gluten Free (GF)",
+        "Vegan (V)"
+      ]
+    },
+    {
+      "date": "2027-01-07",
+      "meals": [
+        "Breakfast"
+      ],
+      "station": "American Grill",
+      "dishes": [
+        "Scrambled Eggs (VGT)",
+        "Biscuits and gravy",
+        "Tator Tots (VGT)",
+        "Sausage Links (GF)",
+        "Lemon Blueberry Croissant Bake (VGT)"
+      ],
+      "tags": [
+        "Vegetarian (VGT)",
+        "Gluten Free (GF)"
       ]
     }
   ]
