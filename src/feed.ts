@@ -43,7 +43,8 @@ export function useFeed<Item>(feed: Feed<Item>) {
       const res = await fetch(DATA_URL + feed.file);
       const json: unknown = await res.json();
       if (!res.ok || !isFeedData<Item>(json)) throw new Error(`Bad ${feed.file} response (${res.status})`);
-      setData(json);
+      // The bundled copy can be newer than GitHub's, e.g. while testing changes before a push.
+      setData(json.updatedAt > feed.bundled.updatedAt ? json : feed.bundled);
       setFailed(false);
       const cache: Cache<Item> = { fetchedAt: Date.now(), data: json };
       await AsyncStorage.setItem(feed.cacheKey, JSON.stringify(cache));

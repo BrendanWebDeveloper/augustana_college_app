@@ -1,6 +1,6 @@
 {
   "source": "https://www.augustana.edu/about-us/events",
-  "updatedAt": "2026-12-21T10:03:56.999Z",
+  "updatedAt": "2026-12-21T10:42:54.141Z",
   "items": [
     {
       "title": "'Method and Muse: Collaborations of Science and Art' exhibit opening",
@@ -10,7 +10,10 @@
       "month": "January",
       "day": "11",
       "time": "7:00 am",
-      "summary": "\"Method and Muse\" is a collaborative exhibit created by the Center for Visual Culture and multiple academic departments across campus that explores the powerful intersection of art and science. By blurring disciplinary lines, scientists and artists inspire new ways to interpret complex, data-driven concepts as emotional and accessible experiences. The exhibition will be open Jan. 11-March 18, 2027, in Centennial Hall."
+      "summary": "\"Method and Muse\" is a collaborative exhibit created by the Center for Visual Culture and multiple academic departments across campus that explores the powerful intersection of art and science. By blurring disciplinary lines, scientists and artists inspire new ways to interpret complex, data-driven concepts as emotional and accessible experiences. The exhibition will be open Jan. 11-March 18, 2027, in Centennial Hall.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Women's Basketball vs. North Central",
@@ -20,7 +23,10 @@
       "month": "January",
       "day": "13",
       "time": "7:00 pm",
-      "summary": "The women's basketball team plays North Central."
+      "summary": "The women's basketball team plays North Central.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Women's Basketball vs. Carroll",
@@ -30,7 +36,10 @@
       "month": "January",
       "day": "16",
       "time": "2:00 pm",
-      "summary": "The women's basketball team plays Carroll."
+      "summary": "The women's basketball team plays Carroll.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Men's Basketball vs. Carroll",
@@ -40,7 +49,10 @@
       "month": "January",
       "day": "16",
       "time": "4:15 pm",
-      "summary": "The men's basketball team plays Carroll."
+      "summary": "The men's basketball team plays Carroll.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Viking Visit Day",
@@ -50,7 +62,8 @@
       "month": "January",
       "day": "18",
       "time": "9:00 am",
-      "summary": "Viking Visit Day helps prospective students and their families learn more about what Augustana College has to offer."
+      "summary": "Viking Visit Day helps prospective students and their families learn more about what Augustana College has to offer.",
+      "categories": []
     },
     {
       "title": "MLK Day keynote: 'Leading Where You Are: Our Shared Responsibility to Build Community'",
@@ -60,7 +73,10 @@
       "month": "January",
       "day": "18",
       "time": "12:00 pm",
-      "summary": "Join us for this year’s MLK Day keynote panel, “Leading Where You Are: Our Shared Responsibility to Build Community,” a conversation with campus and community leaders who are advancing Dr. Martin Luther King Jr.’s vision of the Beloved Community through their work."
+      "summary": "Join us for this year’s MLK Day keynote panel, “Leading Where You Are: Our Shared Responsibility to Build Community,” a conversation with campus and community leaders who are advancing Dr. Martin Luther King Jr.’s vision of the Beloved Community through their work.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Women's Basketball vs. Wheaton",
@@ -70,7 +86,10 @@
       "month": "January",
       "day": "20",
       "time": "5:00 pm",
-      "summary": "The women's basketball team plays Wheaton."
+      "summary": "The women's basketball team plays Wheaton.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Men's Basketball vs. Elmhurst",
@@ -80,7 +99,10 @@
       "month": "January",
       "day": "20",
       "time": "7:15 pm",
-      "summary": "The men's basketball team plays Elmhurst."
+      "summary": "The men's basketball team plays Elmhurst.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Women's Bowling Vikings Classic",
@@ -90,7 +112,10 @@
       "month": "January",
       "day": "23",
       "time": "10:00 am",
-      "summary": "The women's bowling team participates in the Vikings Classic."
+      "summary": "The women's bowling team participates in the Vikings Classic.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Women's Basketball vs. Elmhurst",
@@ -100,7 +125,10 @@
       "month": "January",
       "day": "27",
       "time": "7:00 pm",
-      "summary": "The women's basketball team plays Elmhurst."
+      "summary": "The women's basketball team plays Elmhurst.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Women's Basketball vs. Illinois Wesleyan",
@@ -110,7 +138,10 @@
       "month": "January",
       "day": "30",
       "time": "2:00 pm",
-      "summary": "The women's basketball team plays Illinois Wesleyan."
+      "summary": "The women's basketball team plays Illinois Wesleyan.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Men's Basketball vs. Illinois Wesleyan",
@@ -120,7 +151,10 @@
       "month": "January",
       "day": "30",
       "time": "4:15 pm",
-      "summary": "The men's basketball team plays Illinois Wesleyan."
+      "summary": "The men's basketball team plays Illinois Wesleyan.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Augustana Endowment Society meeting",
@@ -130,7 +164,8 @@
       "month": "February",
       "day": "3",
       "time": "1:30 pm",
-      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting."
+      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting.",
+      "categories": []
     },
     {
       "title": "Men's Basketball vs. North Central",
@@ -140,7 +175,10 @@
       "month": "February",
       "day": "10",
       "time": "7:00 pm",
-      "summary": "The men's basketball team plays North Central."
+      "summary": "The men's basketball team plays North Central.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "CareerFest '27, hosted by CCCI",
@@ -150,7 +188,10 @@
       "month": "February",
       "day": "12",
       "time": "11:00 am",
-      "summary": "If you are a student seeking part time, full-time jobs, internship opportunities or graduate schools, plan to attend CareerFest '27. This event offers a chance to meet with a variety of career fields and graduate schools who value the skills and experiences unique to students from small, private liberal arts colleges."
+      "summary": "If you are a student seeking part time, full-time jobs, internship opportunities or graduate schools, plan to attend CareerFest '27. This event offers a chance to meet with a variety of career fields and graduate schools who value the skills and experiences unique to students from small, private liberal arts colleges.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "CCCI Career Fair 2027",
@@ -160,7 +201,10 @@
       "month": "February",
       "day": "12",
       "time": "11:00 am",
-      "summary": "If you are a student seeking part time, full-time jobs, internship opportunities or graduate schools, plan to attend the CCCI Career Fair (formerly CareerFest). This event, which runs from 11 a.m.-2 p.m., offers a chance to meet with a variety of career fields and graduate schools who value the skills and experiences unique to students from small, private liberal arts colleges."
+      "summary": "If you are a student seeking part time, full-time jobs, internship opportunities or graduate schools, plan to attend the CCCI Career Fair (formerly CareerFest). This event, which runs from 11 a.m.-2 p.m., offers a chance to meet with a variety of career fields and graduate schools who value the skills and experiences unique to students from small, private liberal arts colleges.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Academic Scholarship Day",
@@ -170,7 +214,8 @@
       "month": "February",
       "day": "13",
       "time": "9:00 am",
-      "summary": "Academic Scholarship Days help prospective students and their families learn more about what Augustana College has to offer."
+      "summary": "Academic Scholarship Days help prospective students and their families learn more about what Augustana College has to offer.",
+      "categories": []
     },
     {
       "title": "Women's Basketball vs. Millikin",
@@ -180,7 +225,10 @@
       "month": "February",
       "day": "13",
       "time": "6:00 pm",
-      "summary": "The women's basketball team plays Millikin."
+      "summary": "The women's basketball team plays Millikin.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Men's Basketball vs. Millikin",
@@ -190,7 +238,10 @@
       "month": "February",
       "day": "13",
       "time": "8:15 pm",
-      "summary": "The men's basketball team plays Millikin."
+      "summary": "The men's basketball team plays Millikin.",
+      "categories": [
+        "sports"
+      ]
     },
     {
       "title": "Student composition recital",
@@ -200,7 +251,10 @@
       "month": "February",
       "day": "16",
       "time": "7:30 pm",
-      "summary": "Student composers will perform a recital."
+      "summary": "Student composers will perform a recital.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Spring QC EXPO '27",
@@ -210,7 +264,10 @@
       "month": "February",
       "day": "17",
       "time": "1:00 pm",
-      "summary": "Looking for an internship, part-time job, full-time opportunity, or exploring graduate school? Don’t miss the spring QC EXPO ’27!"
+      "summary": "Looking for an internship, part-time job, full-time opportunity, or exploring graduate school? Don’t miss the spring QC EXPO ’27!",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Teacher's Fair 2027",
@@ -220,7 +277,10 @@
       "month": "February",
       "day": "24",
       "time": "4:30 pm",
-      "summary": "This fair connects future educators with the school districts that need them most. Augustana College invites education students and regional school districts to campus for our inaugural Teacher’s Fair!"
+      "summary": "This fair connects future educators with the school districts that need them most. Augustana College invites education students and regional school districts to campus for our inaugural Teacher’s Fair!",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Augustana Endowment Society meeting",
@@ -230,7 +290,8 @@
       "month": "March",
       "day": "3",
       "time": "1:30 pm",
-      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting."
+      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting.",
+      "categories": []
     },
     {
       "title": "Spring Preview Day",
@@ -240,7 +301,8 @@
       "month": "March",
       "day": "15",
       "time": "9:00 am",
-      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer."
+      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer.",
+      "categories": []
     },
     {
       "title": "Master of Science in Speech-Language Pathology Virtual Visit Day",
@@ -250,7 +312,8 @@
       "month": "March",
       "day": "19",
       "time": "12:00 pm",
-      "summary": "Join us virtually to learn more about the Master of Science in Speech-Language Pathology program from our helpful faculty and current MS-SLP students. We will share information on our robust clinical opportunities, highly flexible second year and strong faculty/student connections. We hope you can join us!"
+      "summary": "Join us virtually to learn more about the Master of Science in Speech-Language Pathology program from our helpful faculty and current MS-SLP students. We will share information on our robust clinical opportunities, highly flexible second year and strong faculty/student connections. We hope you can join us!",
+      "categories": []
     },
     {
       "title": "Harmonizing the Quad Cities concert",
@@ -260,7 +323,10 @@
       "month": "March",
       "day": "19",
       "time": "7:30 pm",
-      "summary": "Harmonizing the Quad Cities is a collaborative string orchestra concert led by Dr. Hisham Bravo Groover. The event brings together professional musicians from Augustana, the Quad City Symphony Orchestra, and local public school music educators. It also will feature a unique mentorship opportunity where select student musicians from Augustana and the Youth Symphony Orchestra will perform side-by-side on stage with these professionals."
+      "summary": "Harmonizing the Quad Cities is a collaborative string orchestra concert led by Dr. Hisham Bravo Groover. The event brings together professional musicians from Augustana, the Quad City Symphony Orchestra, and local public school music educators. It also will feature a unique mentorship opportunity where select student musicians from Augustana and the Youth Symphony Orchestra will perform side-by-side on stage with these professionals.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Spring Preview Day",
@@ -270,7 +336,8 @@
       "month": "March",
       "day": "22",
       "time": "9:00 am",
-      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer."
+      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer.",
+      "categories": []
     },
     {
       "title": "Spring Preview Day",
@@ -280,7 +347,8 @@
       "month": "March",
       "day": "25",
       "time": "9:00 am",
-      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer."
+      "summary": "Spring Preview Days help prospective students and their families learn more about what Augustana College has to offer.",
+      "categories": []
     },
     {
       "title": "Augustana Endowment Society meeting",
@@ -290,7 +358,8 @@
       "month": "April",
       "day": "7",
       "time": "1:30 pm",
-      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting."
+      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting.",
+      "categories": []
     },
     {
       "title": "'The Wolves'",
@@ -300,7 +369,10 @@
       "month": "April",
       "day": "8",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wolves'",
@@ -310,7 +382,10 @@
       "month": "April",
       "day": "9",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wolves'",
@@ -320,7 +395,10 @@
       "month": "April",
       "day": "10",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wolves'",
@@ -330,7 +408,10 @@
       "month": "April",
       "day": "11",
       "time": "1:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wolves,\" directed by Dr. Jennifer Popple, associate professor and co-chair of theatre.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wager'",
@@ -340,7 +421,10 @@
       "month": "April",
       "day": "15",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wager'",
@@ -350,7 +434,10 @@
       "month": "April",
       "day": "16",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wager'",
@@ -360,7 +447,10 @@
       "month": "April",
       "day": "17",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Wager'",
@@ -370,7 +460,10 @@
       "month": "April",
       "day": "18",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Wager,\" directed by DJ Roberts '27.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Piano recital: James Mihevc",
@@ -380,7 +473,10 @@
       "month": "April",
       "day": "25",
       "time": "4:00 pm",
-      "summary": "James Mihevc, a junior piano performance major, will perform a junior piano recital."
+      "summary": "James Mihevc, a junior piano performance major, will perform a junior piano recital.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Celebration of Learning 2027",
@@ -390,7 +486,10 @@
       "month": "May",
       "day": "5",
       "time": "8:00 am",
-      "summary": "The annual Celebration of Learning shares and showcases original scholarship and creative work by students, faculty and staff throughout the day."
+      "summary": "The annual Celebration of Learning shares and showcases original scholarship and creative work by students, faculty and staff throughout the day.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Augustana Endowment Society meeting",
@@ -400,7 +499,8 @@
       "month": "May",
       "day": "5",
       "time": "1:30 pm",
-      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting."
+      "summary": "Augustana's Endowment Society encourages all interested persons to gather for the monthly meeting.",
+      "categories": []
     },
     {
       "title": "'The Mystery of Edwin Drood'",
@@ -410,7 +510,10 @@
       "month": "May",
       "day": "6",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Mystery of Edwin Drood'",
@@ -420,7 +523,10 @@
       "month": "May",
       "day": "7",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Mystery of Edwin Drood'",
@@ -430,7 +536,10 @@
       "month": "May",
       "day": "8",
       "time": "7:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "'The Mystery of Edwin Drood'",
@@ -440,7 +549,10 @@
       "month": "May",
       "day": "9",
       "time": "1:30 pm",
-      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film."
+      "summary": "The Augustana College Department of Theatre and Film presents \"The Mystery of Edwin Drood,\" directed by Jeremiah Downes, professor of theatre and film.",
+      "categories": [
+        "arts"
+      ]
     },
     {
       "title": "Trinity College of Nursing & Health Sciences Spring Commencement",
@@ -450,7 +562,10 @@
       "month": "May",
       "day": "12",
       "time": "6:00 pm",
-      "summary": "Trinity College of Nursing & Health Sciences will hold its spring commencement and pinning ceremony on May 12, 6-8 p.m.."
+      "summary": "Trinity College of Nursing & Health Sciences will hold its spring commencement and pinning ceremony on May 12, 6-8 p.m..",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Master's Hooding Ceremony",
@@ -460,7 +575,10 @@
       "month": "May",
       "day": "21",
       "time": "1:30 pm",
-      "summary": "The Master's Hooding Ceremony for graduating students in speech-language pathology will begin at 1:30 p.m."
+      "summary": "The Master's Hooding Ceremony for graduating students in speech-language pathology will begin at 1:30 p.m.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Senior Departmental Honors Convocation",
@@ -470,7 +588,10 @@
       "month": "May",
       "day": "21",
       "time": "3:00 pm",
-      "summary": "This event honors students selected for special honors awarded by the various academic and administrative departments on campus. Honorees will receive an invitation from Academic Affairs. Family and friends are welcome to attend. No tickets are required."
+      "summary": "This event honors students selected for special honors awarded by the various academic and administrative departments on campus. Honorees will receive an invitation from Academic Affairs. Family and friends are welcome to attend. No tickets are required.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "Blessing of the Graduates: A Baccalaureate",
@@ -480,7 +601,10 @@
       "month": "May",
       "day": "21",
       "time": "5:00 pm",
-      "summary": "The Blessing of the Graduates: A Baccalaureate is a service for graduates."
+      "summary": "The Blessing of the Graduates: A Baccalaureate is a service for graduates.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "167th Commencement",
@@ -490,7 +614,10 @@
       "month": "May",
       "day": "22",
       "time": "2:00 pm",
-      "summary": "Augustana College will hold its 167th Commencement Convocation at 2 p.m. Doors open at noon."
+      "summary": "Augustana College will hold its 167th Commencement Convocation at 2 p.m. Doors open at noon.",
+      "categories": [
+        "student"
+      ]
     },
     {
       "title": "2027 Symposium Day",
@@ -500,7 +627,10 @@
       "month": "October",
       "day": "21",
       "time": "8:00 am",
-      "summary": "Once a semester, Augustana devotes a full day to an alternative approach for learning and opens the process to the entire campus community."
+      "summary": "Once a semester, Augustana devotes a full day to an alternative approach for learning and opens the process to the entire campus community.",
+      "categories": [
+        "student"
+      ]
     }
   ]
 }

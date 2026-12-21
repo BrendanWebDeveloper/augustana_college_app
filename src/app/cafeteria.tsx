@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Linking, Pressable, RefreshControl, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
+import { Chips } from '@/components/Chips';
 import { shared } from '@/components/Rows';
 import { useMenu, type MenuItem } from '@/menu';
 import { colors, fonts } from '@/theme';
@@ -49,19 +50,9 @@ export default function CafeteriaScreen() {
 
       {days.length === 0 ? <Text style={shared.lead}>No menu is posted right now.</Text> : null}
 
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.days} contentContainerStyle={styles.daysRow}>
-        {days.map((d) => (
-          <Pressable
-            key={d}
-            onPress={() => setPicked(d)}
-            accessibilityRole="button"
-            accessibilityState={{ selected: d === day }}
-            style={[styles.day, d === day && styles.dayOn]}
-          >
-            <Text style={[styles.dayText, d === day && styles.dayTextOn]}>{dayLabel(d, today)}</Text>
-          </Pressable>
-        ))}
-      </ScrollView>
+      {day ? (
+        <Chips options={days.map((d) => ({ key: d, label: dayLabel(d, today) }))} selected={day} onSelect={setPicked} />
+      ) : null}
 
       {meals.map(([heading, stations]) => (
         <View key={heading} style={styles.meal}>
@@ -104,20 +95,6 @@ export default function CafeteriaScreen() {
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.cream },
   content: { paddingHorizontal: 20, paddingTop: 18 },
-  // Lets the day buttons scroll to the screen edges, past the page padding.
-  days: { flexGrow: 0, marginHorizontal: -20 },
-  daysRow: { paddingHorizontal: 20, gap: 8 },
-  day: {
-    paddingHorizontal: 14,
-    paddingVertical: 11,
-    borderRadius: 8,
-    borderWidth: 1,
-    borderColor: colors.line,
-    backgroundColor: colors.white,
-  },
-  dayOn: { backgroundColor: colors.ivy, borderColor: colors.ivy },
-  dayText: { fontFamily: fonts.mono, fontSize: 12, color: colors.ivy },
-  dayTextOn: { color: colors.white },
   meal: { marginTop: 22 },
   mealName: { fontFamily: fonts.mono, fontSize: 12, color: colors.clay },
   station: { paddingVertical: 12, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: colors.line },
