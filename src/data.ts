@@ -26,10 +26,13 @@ export const aces = {
   ],
 };
 
-// Gerber stations with a standing selection, which the daily menu (src/menu.ts) never lists.
+// What Gerber serves every day, on top of the daily menu (src/menu.ts). American Grill and Bella Luna
+// also have daily specials there; the other stations never appear in it.
 // Source: https://www.augustana.edu/student-life/residential-life/dining/locations (checked Dec 2026)
 export const everydayStations = [
   { station: 'Breakfast Bar', serves: 'Open all day: cereals, bagels, muffins, waffles and more' },
+  { station: 'American Grill', serves: 'Grilled sandwiches, quesadillas, fries, Viking Subs and Burgers' },
+  { station: 'Bella Luna', serves: 'Fresh-baked pizzas and made-to-order pasta' },
   { station: 'Green Creations', serves: 'Salad bar, sandwiches and wraps, housemade soups, fruit and yogurt bar' },
   { station: 'Söt', serves: 'Fresh pastries and desserts from the college bakery' },
   { station: 'Drinks', serves: 'Juices, milk, sodas, coffee and teas' },
