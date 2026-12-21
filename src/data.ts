@@ -25,3 +25,12 @@ export const aces = {
     { label: 'Note', text: 'Groups of 2 or fewer', meta: 'No pickups or drop-offs at businesses' },
   ],
 };
+
+// Gerber stations with a standing selection, which the daily menu (src/menu.ts) never lists.
+// Source: https://www.augustana.edu/student-life/residential-life/dining/locations (checked Dec 2026)
+export const everydayStations = [
+  { station: 'Breakfast Bar', serves: 'Open all day: cereals, bagels, muffins, waffles and more' },
+  { station: 'Green Creations', serves: 'Salad bar, sandwiches and wraps, housemade soups, fruit and yogurt bar' },
+  { station: 'Söt', serves: 'Fresh pastries and desserts from the college bakery' },
+  { station: 'Drinks', serves: 'Juices, milk, sodas, coffee and teas' },
+];

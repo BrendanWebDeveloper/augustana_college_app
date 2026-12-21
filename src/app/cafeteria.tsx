@@ -4,6 +4,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { Chips } from '@/components/Chips';
 import { shared } from '@/components/Rows';
+import { everydayStations } from '@/data';
 import { useMenu, type MenuItem } from '@/menu';
 import { colors, fonts } from '@/theme';
 import { useToday } from '@/today';
@@ -75,6 +76,18 @@ export default function CafeteriaScreen() {
           })}
         </View>
       ))}
+
+      <View style={styles.meal}>
+        <Text style={styles.mealName} accessibilityRole="header">
+          EVERY DAY GERBER IS OPEN
+        </Text>
+        {everydayStations.map((s) => (
+          <View key={s.station} style={styles.station}>
+            <Text style={styles.stationName}>{s.station}</Text>
+            <Text style={styles.dish}>{s.serves}</Text>
+          </View>
+        ))}
+      </View>
 
       <Text style={styles.note}>
         VGT vegetarian · V vegan · GF gluten free. Labels come from Dining Services. If you have an allergy, check with
