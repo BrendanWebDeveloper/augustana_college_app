@@ -60,7 +60,7 @@ export function BlockRow({
   );
 }
 
-/** Short mono label on the left — used by the Cafeteria menu. */
+/** Short mono label on the left — used by Augie Aces. */
 export function LabelRow({ label, title, meta }: { label: string; title: string; meta: string }) {
   return (
     <View style={styles.row}>

@@ -1,14 +1,15 @@
-// Helpers shared by fetch-news.mjs and fetch-events.mjs.
+// Helpers shared by the fetch-*.mjs scripts.
 
 import { readFile, writeFile } from 'node:fs/promises';
 
 export const SITE = 'https://www.augustana.edu';
 
-export async function fetchPage(url) {
+export async function fetchPage(url, headers = {}) {
   const res = await fetch(url, {
     headers: {
       'User-Agent':
         'AugieCampusApp/1.0 (student project; +https://github.com/BrendanWebDeveloper/augustana_college_app)',
+      ...headers,
     },
   });
   if (!res.ok) throw new Error(`${url} returned HTTP ${res.status}`);

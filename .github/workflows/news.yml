@@ -1,6 +1,6 @@
-# Refreshes data/news.json and data/events.json from augustana.edu once a day.
+# Refreshes the news, events and dining menu files in data/ from Augustana's websites once a day.
 # The app downloads those files, so students see new content without an app update.
-name: Refresh news and events
+name: Refresh news, events and menu
 
 on:
   schedule:
@@ -19,19 +19,21 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/fetch-news.mjs
-      # !cancelled(): if one page breaks, still refresh and commit the other.
+      # !cancelled(): if one page breaks, still refresh and commit the others.
       - run: node scripts/fetch-events.mjs
+        if: ${{ !cancelled() }}
+      - run: node scripts/fetch-menu.mjs
         if: ${{ !cancelled() }}
       - name: Commit if anything changed
         if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json data/events.json
+          git add data/news.json data/events.json data/menu.json
           # The scripts only rewrite a file when its content changed.
           if git diff --cached --quiet; then
             echo "Nothing new."
           else
-            git commit -m "Refresh news and events from augustana.edu"
+            git commit -m "Refresh news, events and menu from Augustana"
             git push
           fi

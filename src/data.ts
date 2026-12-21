@@ -1,7 +1,6 @@
-// Placeholder content carried over from the HTML prototype.
-// Replace with a real feed (dining menu) when available.
-// News and Events are live: see src/feed.ts and scripts/.
+// Fixed content for the app. News, Events and the Cafeteria Menu are live: see src/feed.ts and scripts/.
 
+// Placeholder carried over from the HTML prototype; it doesn't update itself.
 export const term = 'FALL TERM · WEEK 6';
 
 export type Section = 'map' | 'news' | 'events' | 'aces' | 'cafeteria';
@@ -26,14 +25,5 @@ export const aces = {
     { label: 'Area', text: '28th St to 45th St', meta: '5th Ave to 14th Ave' },
     { label: 'Bring', text: 'Your Augustana ID', meta: 'Drivers will ask to see it' },
     { label: 'Note', text: 'Groups of 2 or fewer', meta: 'No pickups or drop-offs at businesses' },
-  ],
-};
-
-export const cafeteria = {
-  lead: 'Dining Commons — Tuesday, October 6',
-  meals: [
-    { meal: 'Lunch', name: 'Grilled Chicken Bowl', where: 'Dining Commons · 11a–2p' },
-    { meal: 'Lunch', name: 'Roasted Veggie Pasta', where: 'Dining Commons · 11a–2p' },
-    { meal: 'Dinner', name: 'Taco Bar', where: 'Dining Commons · 5p–8p' },
   ],
 };
