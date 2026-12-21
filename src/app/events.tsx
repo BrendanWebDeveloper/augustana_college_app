@@ -13,7 +13,7 @@ const KEEP_AFTER_START_MS = 3 * 60 * 60 * 1000;
 const FILTERS: { key: 'all' | EventCategory; label: string }[] = [
   { key: 'all', label: 'All' },
   { key: 'sports', label: 'Sports' },
-  { key: 'arts', label: 'Arts & Theatre' },
+  { key: 'arts', label: 'Arts' },
   { key: 'student', label: 'Student Life' },
 ];
 
