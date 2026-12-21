@@ -1,7 +1,5 @@
-// Fixed content for the app. News, Events and the Cafeteria Menu are live: see src/feed.ts and scripts/.
-
-// Placeholder carried over from the HTML prototype; it doesn't update itself.
-export const term = 'FALL TERM · WEEK 6';
+// Fixed content for the app. News, Events, the Cafeteria Menu and the term in the header are live:
+// see src/feed.ts and scripts/.
 
 export type Section = 'map' | 'news' | 'events' | 'aces' | 'cafeteria';
 

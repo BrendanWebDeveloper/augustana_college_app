@@ -39,6 +39,7 @@
     "news": "node scripts/fetch-news.mjs",
     "events": "node scripts/fetch-events.mjs",
     "menu": "node scripts/fetch-menu.mjs",
+    "term": "node scripts/fetch-term.mjs",
     "typecheck": "tsc --noEmit"
   },
   "private": true

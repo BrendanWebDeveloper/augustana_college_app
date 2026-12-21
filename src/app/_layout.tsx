@@ -8,10 +8,11 @@ import { View } from 'react-native';
 import { GestureHandlerRootView } from 'react-native-gesture-handler';
 
 import { TopBar } from '@/components/TopBar';
-import { term } from '@/data';
+import { useTerm } from '@/term';
 import { colors } from '@/theme';
 
 export default function RootLayout() {
+  const term = useTerm();
   const [loaded, error] = useFonts({
     Oswald_500Medium,
     Oswald_600SemiBold,
@@ -34,7 +35,7 @@ export default function RootLayout() {
           header: ({ navigation, options, back }) => (
             <TopBar
               title={options.title ?? 'AUGUSTANA COLLEGE APP'}
-              subtitle={back ? 'AUGUSTANA COLLEGE' : term}
+              subtitle={(!back && term) || 'AUGUSTANA COLLEGE'}
               onBack={back ? navigation.goBack : undefined}
             />
           ),

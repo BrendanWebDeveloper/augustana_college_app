@@ -5,14 +5,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { shared } from '@/components/Rows';
 import { useMenu, type MenuItem } from '@/menu';
 import { colors, fonts } from '@/theme';
+import { useToday } from '@/today';
 
 const MEALS = ['Breakfast', 'Brunch', 'Lunch', 'Dinner'];
-
-/** Today as "YYYY-MM-DD", to compare with menu dates. */
-function todayKey() {
-  const d = new Date();
-  return [d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, '0')).join('-');
-}
 
 function dayLabel(key: string, today: string) {
   if (key === today) return 'Today';
@@ -34,7 +29,7 @@ function groupByMeal(items: MenuItem[]) {
 export default function CafeteriaScreen() {
   const insets = useSafeAreaInsets();
   const { data, refreshing, failed, refresh } = useMenu();
-  const [today] = useState(todayKey);
+  const today = useToday();
   const [picked, setPicked] = useState<string | null>(null);
 
   const days = [...new Set(data.items.map((i) => i.date))].filter((date) => date >= today).sort();

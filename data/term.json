@@ -1,0 +1,326 @@
+{
+  "source": "https://www.augustana.edu/academics/calendar",
+  "updatedAt": "2026-12-21T10:25:15.714Z",
+  "items": [
+    {
+      "start": "2026-07-01",
+      "label": "SUMMER BREAK"
+    },
+    {
+      "start": "2026-08-31",
+      "label": "FALL SEMESTER · WEEK 1"
+    },
+    {
+      "start": "2026-09-07",
+      "label": "FALL SEMESTER · WEEK 2"
+    },
+    {
+      "start": "2026-09-14",
+      "label": "FALL SEMESTER · WEEK 3"
+    },
+    {
+      "start": "2026-09-21",
+      "label": "FALL SEMESTER · WEEK 4"
+    },
+    {
+      "start": "2026-09-28",
+      "label": "FALL SEMESTER · WEEK 5"
+    },
+    {
+      "start": "2026-10-05",
+      "label": "FALL SEMESTER · WEEK 6"
+    },
+    {
+      "start": "2026-10-12",
+      "label": "FALL SEMESTER · WEEK 7"
+    },
+    {
+      "start": "2026-10-19",
+      "label": "FALL SEMESTER · WEEK 8"
+    },
+    {
+      "start": "2026-10-26",
+      "label": "FALL SEMESTER · WEEK 9"
+    },
+    {
+      "start": "2026-11-02",
+      "label": "FALL SEMESTER · WEEK 10"
+    },
+    {
+      "start": "2026-11-09",
+      "label": "FALL SEMESTER · WEEK 11"
+    },
+    {
+      "start": "2026-11-16",
+      "label": "FALL SEMESTER · WEEK 12"
+    },
+    {
+      "start": "2026-11-23",
+      "label": "FALL SEMESTER · WEEK 13"
+    },
+    {
+      "start": "2026-11-30",
+      "label": "FALL SEMESTER · WEEK 14"
+    },
+    {
+      "start": "2026-12-07",
+      "label": "FALL SEMESTER · EXAM WEEK"
+    },
+    {
+      "start": "2026-12-12",
+      "label": "WINTER BREAK"
+    },
+    {
+      "start": "2027-01-04",
+      "label": "J-TERM · WEEK 1"
+    },
+    {
+      "start": "2027-01-11",
+      "label": "J-TERM · WEEK 2"
+    },
+    {
+      "start": "2027-01-18",
+      "label": "J-TERM · WEEK 3"
+    },
+    {
+      "start": "2027-01-25",
+      "label": "J-TERM · WEEK 4"
+    },
+    {
+      "start": "2027-01-27",
+      "label": "J-TERM BREAK"
+    },
+    {
+      "start": "2027-02-03",
+      "label": "SPRING SEMESTER · WEEK 1"
+    },
+    {
+      "start": "2027-02-08",
+      "label": "SPRING SEMESTER · WEEK 2"
+    },
+    {
+      "start": "2027-02-15",
+      "label": "SPRING SEMESTER · WEEK 3"
+    },
+    {
+      "start": "2027-02-22",
+      "label": "SPRING SEMESTER · WEEK 4"
+    },
+    {
+      "start": "2027-03-01",
+      "label": "SPRING SEMESTER · WEEK 5"
+    },
+    {
+      "start": "2027-03-08",
+      "label": "SPRING SEMESTER · WEEK 6"
+    },
+    {
+      "start": "2027-03-15",
+      "label": "SPRING SEMESTER · WEEK 7"
+    },
+    {
+      "start": "2027-03-22",
+      "label": "SPRING BREAK"
+    },
+    {
+      "start": "2027-03-30",
+      "label": "SPRING SEMESTER · WEEK 8"
+    },
+    {
+      "start": "2027-04-05",
+      "label": "SPRING SEMESTER · WEEK 9"
+    },
+    {
+      "start": "2027-04-12",
+      "label": "SPRING SEMESTER · WEEK 10"
+    },
+    {
+      "start": "2027-04-19",
+      "label": "SPRING SEMESTER · WEEK 11"
+    },
+    {
+      "start": "2027-04-26",
+      "label": "SPRING SEMESTER · WEEK 12"
+    },
+    {
+      "start": "2027-05-03",
+      "label": "SPRING SEMESTER · WEEK 13"
+    },
+    {
+      "start": "2027-05-10",
+      "label": "SPRING SEMESTER · WEEK 14"
+    },
+    {
+      "start": "2027-05-17",
+      "label": "SPRING SEMESTER · EXAM WEEK"
+    },
+    {
+      "start": "2027-05-22",
+      "label": "SUMMER BREAK"
+    },
+    {
+      "start": "2027-06-01",
+      "label": "SUMMER SESSION"
+    },
+    {
+      "start": "2027-06-26",
+      "label": "SUMMER BREAK"
+    },
+    {
+      "start": "2027-08-25",
+      "label": "FALL SEMESTER · WEEK 1"
+    },
+    {
+      "start": "2027-08-30",
+      "label": "FALL SEMESTER · WEEK 2"
+    },
+    {
+      "start": "2027-09-06",
+      "label": "FALL SEMESTER · WEEK 3"
+    },
+    {
+      "start": "2027-09-13",
+      "label": "FALL SEMESTER · WEEK 4"
+    },
+    {
+      "start": "2027-09-20",
+      "label": "FALL SEMESTER · WEEK 5"
+    },
+    {
+      "start": "2027-09-27",
+      "label": "FALL SEMESTER · WEEK 6"
+    },
+    {
+      "start": "2027-10-04",
+      "label": "FALL SEMESTER · WEEK 7"
+    },
+    {
+      "start": "2027-10-11",
+      "label": "FALL SEMESTER · WEEK 8"
+    },
+    {
+      "start": "2027-10-18",
+      "label": "FALL SEMESTER · WEEK 9"
+    },
+    {
+      "start": "2027-10-25",
+      "label": "FALL SEMESTER · WEEK 10"
+    },
+    {
+      "start": "2027-11-01",
+      "label": "FALL SEMESTER · WEEK 11"
+    },
+    {
+      "start": "2027-11-08",
+      "label": "FALL SEMESTER · WEEK 12"
+    },
+    {
+      "start": "2027-11-15",
+      "label": "FALL SEMESTER · WEEK 13"
+    },
+    {
+      "start": "2027-11-22",
+      "label": "FALL SEMESTER · WEEK 14"
+    },
+    {
+      "start": "2027-11-29",
+      "label": "FALL SEMESTER · WEEK 15"
+    },
+    {
+      "start": "2027-12-06",
+      "label": "FALL SEMESTER · EXAM WEEK"
+    },
+    {
+      "start": "2027-12-11",
+      "label": "WINTER BREAK"
+    },
+    {
+      "start": "2028-01-12",
+      "label": "SPRING SEMESTER · WEEK 1"
+    },
+    {
+      "start": "2028-01-17",
+      "label": "SPRING SEMESTER · WEEK 2"
+    },
+    {
+      "start": "2028-01-24",
+      "label": "SPRING SEMESTER · WEEK 3"
+    },
+    {
+      "start": "2028-01-31",
+      "label": "SPRING SEMESTER · WEEK 4"
+    },
+    {
+      "start": "2028-02-07",
+      "label": "SPRING SEMESTER · WEEK 5"
+    },
+    {
+      "start": "2028-02-14",
+      "label": "SPRING SEMESTER · WEEK 6"
+    },
+    {
+      "start": "2028-02-21",
+      "label": "SPRING SEMESTER · WEEK 7"
+    },
+    {
+      "start": "2028-02-28",
+      "label": "SPRING SEMESTER · WEEK 8"
+    },
+    {
+      "start": "2028-03-06",
+      "label": "SPRING SEMESTER · WEEK 9"
+    },
+    {
+      "start": "2028-03-13",
+      "label": "SPRING BREAK"
+    },
+    {
+      "start": "2028-03-20",
+      "label": "SPRING SEMESTER · WEEK 10"
+    },
+    {
+      "start": "2028-03-27",
+      "label": "SPRING SEMESTER · WEEK 11"
+    },
+    {
+      "start": "2028-04-03",
+      "label": "SPRING SEMESTER · WEEK 12"
+    },
+    {
+      "start": "2028-04-10",
+      "label": "SPRING SEMESTER · WEEK 13"
+    },
+    {
+      "start": "2028-04-17",
+      "label": "SPRING SEMESTER · WEEK 14"
+    },
+    {
+      "start": "2028-04-24",
+      "label": "SPRING SEMESTER · EXAM WEEK"
+    },
+    {
+      "start": "2028-04-29",
+      "label": "BREAK"
+    },
+    {
+      "start": "2028-05-03",
+      "label": "MAY TERM · WEEK 1"
+    },
+    {
+      "start": "2028-05-08",
+      "label": "MAY TERM · WEEK 2"
+    },
+    {
+      "start": "2028-05-15",
+      "label": "MAY TERM · WEEK 3"
+    },
+    {
+      "start": "2028-05-22",
+      "label": "MAY TERM · WEEK 4"
+    },
+    {
+      "start": "2028-05-27",
+      "label": "SUMMER BREAK"
+    }
+  ]
+}
