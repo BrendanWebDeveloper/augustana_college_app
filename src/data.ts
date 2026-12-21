@@ -1,6 +1,6 @@
 // Placeholder content carried over from the HTML prototype.
-// Replace with real feeds (events calendar, dining menu) when available.
-// News is live: see src/news.ts and scripts/fetch-news.mjs.
+// Replace with a real feed (dining menu) when available.
+// News and Events are live: see src/feed.ts and scripts/.
 
 export const term = 'FALL TERM · WEEK 6';
 
@@ -9,22 +9,13 @@ export type Section = 'map' | 'news' | 'events' | 'aces' | 'cafeteria';
 export const sections: { route: Section; label: string; note: string }[] = [
   { route: 'map', label: 'Map', note: '104 locations' },
   { route: 'news', label: 'News', note: 'from augustana.edu' },
-  { route: 'events', label: 'Events', note: 'this week' },
+  { route: 'events', label: 'Events', note: 'from augustana.edu' },
   { route: 'aces', label: 'Augie Aces', note: 'campus rides' },
   { route: 'cafeteria', label: 'Cafeteria Menu', note: 'today' },
 ];
 
 // Decoded from the QR code printed on assets/campus-map.jpg ("Scan for online interactive map").
 export const interactiveMapUrl = 'https://map.concept3d.com/?id=415#!ct/17279';
-
-export const events = [
-  { day: '13', mon: 'OCT', title: "Women's Volleyball vs. Benedictine", time: '6:00p' },
-  { day: '14', mon: 'OCT', title: "Women's Soccer vs. Knox", time: '7:00p' },
-  { day: '14', mon: 'OCT', title: "Guest artist recital: Matt Wilson's Leap Day Trio", time: '7:30p' },
-  { day: '15', mon: 'OCT', title: 'Ruthie Bolton: Learning How to Win The Right Way', time: '7:00p' },
-  { day: '16', mon: 'OCT', title: 'Trunk or Treat', time: '4:30p' },
-  { day: '17', mon: 'OCT', title: 'Cross-Country Augustana Interregional Invitational', time: '11:00a' },
-];
 
 // Source: https://www.augustana.edu/student-life/groups/aces (checked Nov 2026)
 export const aces = {

@@ -37,6 +37,7 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "news": "node scripts/fetch-news.mjs",
+    "events": "node scripts/fetch-events.mjs",
     "typecheck": "tsc --noEmit"
   },
   "private": true

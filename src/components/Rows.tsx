@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 
 import { colors, fonts } from '@/theme';
@@ -18,10 +18,31 @@ export function Section({ lead, children }: { lead?: string; children: ReactNode
   );
 }
 
-/** Big number/date block on the left — used by Events and Augie Aces. */
-export function BlockRow({ big, small, title, meta }: { big: string; small: string; title: string; meta: string }) {
+/** Tappable row with a big number/date block on the left — used by Events. */
+export function BlockRow({
+  big,
+  small,
+  title,
+  meta,
+  summary,
+  onPress,
+  accessibilityHint,
+}: {
+  big: string;
+  small: string;
+  title: string;
+  meta: string;
+  summary?: string;
+  onPress: () => void;
+  accessibilityHint?: string;
+}) {
   return (
-    <View style={styles.row}>
+    <Pressable
+      onPress={onPress}
+      accessibilityRole="link"
+      accessibilityHint={accessibilityHint}
+      style={({ pressed }) => [styles.row, pressed && styles.pressed]}
+    >
       <View style={styles.block}>
         <Text style={styles.blockBig}>{big}</Text>
         <Text style={styles.blockSmall}>{small}</Text>
@@ -29,8 +50,13 @@ export function BlockRow({ big, small, title, meta }: { big: string; small: stri
       <View style={styles.body}>
         <Text style={styles.title}>{title}</Text>
         <Text style={styles.meta}>{meta}</Text>
+        {summary ? (
+          <Text style={styles.summary} numberOfLines={2}>
+            {summary}
+          </Text>
+        ) : null}
       </View>
-    </View>
+    </Pressable>
   );
 }
 
@@ -62,6 +88,7 @@ const styles = StyleSheet.create({
     borderBottomWidth: StyleSheet.hairlineWidth,
     borderBottomColor: colors.line,
   },
+  pressed: { opacity: 0.7 },
   block: { width: 52, alignItems: 'center' },
   blockBig: { fontFamily: fonts.displayBold, fontSize: 22, color: colors.ivy, lineHeight: 26 },
   blockSmall: { fontFamily: fonts.mono, fontSize: 10, color: colors.brass },
@@ -69,4 +96,5 @@ const styles = StyleSheet.create({
   body: { flex: 1 },
   title: { fontFamily: fonts.display, fontSize: 15, color: colors.ink },
   meta: { fontFamily: fonts.mono, fontSize: 11, color: colors.faint, marginTop: 3 },
+  summary: { fontFamily: fonts.serif, fontSize: 13, color: colors.muted, marginTop: 5, lineHeight: 18 },
 });

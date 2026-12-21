@@ -1,6 +1,6 @@
-# Refreshes data/news.json from Augustana's news page once a day.
-# The app downloads that file, so students see new stories without an app update.
-name: Refresh news
+# Refreshes data/news.json and data/events.json from augustana.edu once a day.
+# The app downloads those files, so students see new content without an app update.
+name: Refresh news and events
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch: # adds a "Run workflow" button on the GitHub Actions tab
 
 permissions:
-  contents: write # lets the job commit the updated file
+  contents: write # lets the job commit the updated files
 
 jobs:
   refresh:
@@ -19,15 +19,19 @@ jobs:
         with:
           node-version: 24
       - run: node scripts/fetch-news.mjs
-      - name: Commit if the news changed
+      # !cancelled(): if one page breaks, still refresh and commit the other.
+      - run: node scripts/fetch-events.mjs
+        if: ${{ !cancelled() }}
+      - name: Commit if anything changed
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/news.json
-          # The script only rewrites the file when the articles changed.
+          git add data/news.json data/events.json
+          # The scripts only rewrite a file when its content changed.
           if git diff --cached --quiet; then
-            echo "No new articles."
+            echo "Nothing new."
           else
-            git commit -m "Refresh news from augustana.edu"
+            git commit -m "Refresh news and events from augustana.edu"
             git push
           fi
