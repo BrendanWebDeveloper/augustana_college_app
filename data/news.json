@@ -1,6 +1,6 @@
 {
   "source": "https://www.augustana.edu/about-us/news",
-  "updatedAt": "2026-12-19T15:42:33.948Z",
+  "updatedAt": "2026-12-22T17:51:38.809Z",
   "items": [
     {
       "title": "Augustana interns discover more than sloths in Costa Rica",
@@ -14,6 +14,13 @@
       "url": "https://www.augustana.edu/about-us/news/augustana-students-event-focused-hearing-health-and-deaf-culture",
       "date": "December 17, 2026",
       "summary": "Three Augustana College seniors brought hearing health and Deaf culture into focus at a free campus event Nov. 3, giving community members a chance to explore audiology, try American Sign Language (ASL) and receive hearing screenings. The event was part of the communication sciences and disorders majors’ capstone project.",
+      "image": null
+    },
+    {
+      "title": "2026 in review",
+      "url": "https://www.augustana.edu/about-us/news/2026-in-review",
+      "date": "December 15, 2026",
+      "summary": "In 2026, Augustana expanded opportunities for engaged learning and vocational exploration; facilitated student and faculty research and innovation; celebrated a growing legacy of Academic All-Americans; strengthened campus and community well-being; earned ABET accreditation for engineering; and supported healthcare education by signing an agreement to acquire Trinity College of Nursing & Health Sciences.",
       "image": null
     },
     {
@@ -99,13 +106,6 @@
       "date": "December 3, 2026",
       "summary": "College students from rural communities can face particular challenges when it comes to making the most of college. Rural students at Augustana College, however, are “engaged at substantially high levels” in life at college, according to analyses of the 2026 National Survey of Student Engagement (NSSE).",
       "image": "https://www.augustana.edu/files/2026-12/2026_NSSE_thumb.jpg"
-    },
-    {
-      "title": "Tran '20 returns to campus to share his doctoral research",
-      "url": "https://www.augustana.edu/about-us/news/tran-20-returns-campus-share-his-doctoral-research",
-      "date": "December 2, 2026",
-      "summary": "When Dr. Long Tran walked back into the Hanson Hall of Science, he returned to the building where his research career began. The 2020 alumnus talked about his Augustana experience and presented the doctoral work he recently completed at Baylor College of Medicine.",
-      "image": "https://www.augustana.edu/files/2026-12/Tran_presentation.jpeg"
     }
   ]
 }
